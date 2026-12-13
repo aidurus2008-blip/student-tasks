@@ -1,0 +1,17 @@
+{
+  "refreshHours": 6,
+  "userAgent": "Mozilla/5.0 (compatible; StudentTasksBot/1.0)",
+  "allowedHosts": [
+    "24.kg",
+    "www.24.kg"
+  ],
+  "articleUrls": [
+    "https://24.kg/article/afisha-bishkeka-na-vyhodnye-1037243"
+  ],
+  "listPages": [
+    "https://24.kg/",
+    "https://24.kg/article/afisha-bishkeka-na-vyhodnye-1037243"
+  ],
+  "maxArticlesPerList": 3,
+  "maxArticles": 6
+}

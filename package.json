@@ -1,0 +1,9 @@
+{
+  "name": "student-tasks",
+  "version": "1.0.0",
+  "description": "Студент.Задачи: приложение и мини-сервер афиши Бишкека",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/parser.test.js" },
+  "engines": { "node": ">=18" }
+}
